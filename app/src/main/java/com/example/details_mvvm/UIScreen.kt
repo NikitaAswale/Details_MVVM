@@ -71,7 +71,7 @@ fun Middle(posts : List<Posts1>){
     Column(modifier = Modifier.fillMaxSize()
         .padding(24.dp))
     {
-        Text("ID : $",
+        Text("ID : $2",
             fontSize = 18.sp,
             fontWeight = FontWeight.Bold,
             color = Color(0XFF0D47A1)
